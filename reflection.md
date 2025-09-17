@@ -1,0 +1,5 @@
+At first, I had trouble with setting up Git remote. It says something like “Warning: in the working copy of ‘{specificFile}.py’, LF will be replaced by CRLF the next time the Git touches it” and along with other files, that confuses me since I did the step-by-step process in the manual guide and how sir Paragas discussed on how to deal with it. But those instructions doesn’t help me, so I asked ChatGPT and other AI platforms on how to fix that, it gives me other solutions such as doing something in the settings (I forget, which one it is), or in the powershell. That time, I had such hard times, but one solution I found in the internet, typing this ones...
+
+Remove –Item –Recursive –Force “av”; Remove –Item –Recursive –Force “core.git”; Remove –Item –Recursive –Force “core.git”;
+
+These blocks of code really helps and solves the problem. So far, that is the hardest one to deal with, because the way the DJango moves is likely similar to CodeIgniter such as its Model-View-Control (MVC) and routing processes. I hope that this subject will make me somewhat satisfy the hunger in knowledge I have inside.
